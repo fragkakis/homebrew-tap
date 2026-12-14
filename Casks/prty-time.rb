@@ -1,6 +1,6 @@
 cask "prty-time" do
-  version "0.13.0"
-  sha256 "a08fbc3cf724920e745d0aa615d475ebd5e707aae2eb26150e51135b39585f7f"
+  version "0.14.0"
+  sha256 "23a15c18031be0fa6b5716e11e69e84d1cab2931a03a042d3f949ca115841cce"
 
   url "https://github.com/fragkakis/prty-time/releases/download/v#{version}/PRty-Time.zip"
   name "PRty Time"
